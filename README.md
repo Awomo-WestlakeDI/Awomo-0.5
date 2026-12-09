@@ -8,7 +8,7 @@
 
 <p><a href="https://robocasa.ai/leaderboard.html"><b>🥇 #1 on RoboCasa365</b></a> | <a href="https://molmospaces.allen.ai/benchmark"><b>🥈 #2 on MolmoSpaces</b></a> | <a href="https://robodojo-benchmark.com/LeaderBoard"><b>🥉 #3 on RoboDojo</b></a></p>
 
-<p>🌐 <a href="https://awomo-westlakedi.github.io/Awomo-0.5-page/"><b>Project Page</b></a> | 🤗 <a href="https://huggingface.co/Auwomo"><b>Hugging Face</b></a> | 🤖 ModelScope: <b>TBD</b> | 📄 <a href="Awomo_0_5.pdf"><b>Paper</b></a> | 🖥️ Demo: <b>TBD</b></p>
+<p>🌐 <a href="https://awomo-westlakedi.github.io/Awomo-0.5-page/"><b>Project Page</b></a> | 🤗 <a href="https://huggingface.co/Auwomo"><b>Hugging Face</b></a> | 🤖 ModelScope: <b>TBD</b> | 📄 <a href="https://arxiv.org/abs/2612.11741"><b>Paper</b></a> | 🖥️ Demo: <b>TBD</b></p>
 
 <p><a href="#introduction">Introduction</a> | <a href="#checkpoints">Checkpoints</a> | <a href="#documentation">Documentation</a> | <a href="#citation">Citation</a></p>
 
@@ -80,6 +80,7 @@ Parts of this repository are adapted from [PatchWAM](https://github.com/Tianheng
 @article{team2026awomo,
   title={Awomo-0.5 Technical Report},
   author={Team, Awomo-WAM},
+  journal={arXiv preprint arXiv:2612.11741},
   year={2026}
 }
 
